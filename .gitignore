@@ -1,0 +1,5 @@
+# local test photos, scratch runs and the original binary weight shards
+_test/
+_wf/
+_binary-weights-backup/
+.DS_Store
